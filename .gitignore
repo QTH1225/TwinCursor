@@ -1,0 +1,7 @@
+build/
+dist/
+*.exe
+*.o
+*.res
+*.ini
+.tc_write_probe
