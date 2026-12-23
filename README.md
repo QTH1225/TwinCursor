@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="docs/assets/twincursor-logo.png" width="112" height="112" alt="TwinCursor Logo"><br>
-  TwinCursor：左右互搏 · 镜像双鼠标
+  TwinCursor：镜像双鼠标
 </h1>
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="MIT License"></a>
