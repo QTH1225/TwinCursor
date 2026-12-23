@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="docs/assets/twincursor-logo.png" width="112" height="112" alt="TwinCursor Logo"><br>
-  TwinCursor: Mutual Combat · Dual Mirrored Mice
+  TwinCursor: Dual Mirrored Mice
 </h1>
 
 <p align="center">
